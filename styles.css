@@ -1,0 +1,80 @@
+/* Обгортка для центрування картки на сторінці */
+.blog-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-color: #f0f2f5;
+  font-family: "Roboto", sans-serif;
+}
+
+/* КОНТЕЙНЕР КАРТКИ */
+.blog-card {
+  width: 350px;
+  background-color: #afc8f0;
+  margin: 20px; /* Зовнішні відступи */
+
+  /* Вимога: закруглення кутів та приховування контенту */
+  border-radius: 15px;
+  overflow: hidden;
+
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease;
+}
+
+.blog-card:hover {
+  transform: translateY(-5px);
+}
+
+/* Зображення */
+.blog-image {
+  width: 100%;
+  height: 200px;
+  object-fit: cover; /* Щоб фото не стискалося */
+  display: block;
+}
+
+/* Блок з текстом всередині картки */
+.blog-content {
+  padding: 20px; /* Внутрішні відступи для контенту */
+}
+
+.blog-date {
+  font-size: 12px;
+  color: #ac03f4;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  display: block;
+  margin-bottom: 10px;
+}
+
+.blog-title {
+  font-size: 20px;
+  color: #2c3e50;
+  margin-bottom: 12px;
+  line-height: 1.3;
+}
+
+.blog-excerpt {
+  font-size: 15px;
+  color: #6d7777;
+  margin-bottom: 20px;
+  line-height: 1.5;
+}
+
+/* КНОПКА "Читати далі" */
+.read-more-btn {
+  display: inline-block;
+  padding: 10px 20px;
+  background-color: #550661;
+  color: rgb(255, 255, 255);
+  text-decoration: none;
+  border-radius: 5px;
+  font-weight: 500;
+  transition: background-color 0.3s ease; /* Плавна зміна кольору */
+}
+
+/* Вимога: зміна кольору при наведенні :hover */
+.read-more-btn:hover {
+  background-color: #ac07d1;
+}
